@@ -1,42 +1,5 @@
 [
   {
-    "id": "evt-3c0a166627eb6e09c89d",
-    "ts": "2026-11-28T19:03:20+07:00",
-    "agent": "BURU",
-    "type": "mint_watch",
-    "data": {
-      "tg_latest": {},
-      "source_log": "check-2026-11-28-1901-rutin.log",
-      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
-    }
-  },
-  {
-    "id": "evt-07b60359c0a5cb83f8bb",
-    "ts": "2026-11-28T19:05:00+07:00",
-    "agent": "PASAR",
-    "type": "sell_watch",
-    "data": {
-      "collections": 30,
-      "http_ok": 30,
-      "total_floor_bnb": 0.00681322,
-      "total_volume_bnb": 0.175056,
-      "source_file": "nft-floors-2026-11-28-1857-s4.jsonl"
-    }
-  },
-  {
-    "id": "evt-fe5cdb9ec6108acda63f",
-    "ts": "2026-11-28T19:08:14+07:00",
-    "agent": "PASAR",
-    "type": "sell_watch",
-    "data": {
-      "collections": 28,
-      "http_ok": 28,
-      "total_floor_bnb": 10.0047036,
-      "total_volume_bnb": 28.40020194,
-      "source_file": "nft-floors-2026-11-28-1857-s6.jsonl"
-    }
-  },
-  {
     "id": "evt-8b26575633169236355d",
     "ts": "2026-11-28T19:08:19+07:00",
     "agent": "BURU",
@@ -1180,6 +1143,39 @@
     "data": {
       "tg_latest": {},
       "source_log": "check-2026-11-29-0921-rutin.log",
+      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
+    }
+  },
+  {
+    "id": "evt-f672d7989685600af12d",
+    "ts": "2026-11-29T09:41:12+07:00",
+    "agent": "PASAR",
+    "type": "sell_watch",
+    "data": {
+      "collections": 28,
+      "http_ok": 28,
+      "total_floor_bnb": 10.0047036,
+      "total_volume_bnb": 28.40020194,
+      "source_file": "nft-floors-2026-11-29-0927-s6.jsonl"
+    }
+  },
+  {
+    "id": "evt-963218a6091748391989",
+    "ts": "2026-11-29T09:43:17+07:00",
+    "agent": "TUGAS",
+    "type": "loker",
+    "data": {
+      "findings_total": 81
+    }
+  },
+  {
+    "id": "evt-ff5f80dc1ed7afc7c406",
+    "ts": "2026-11-29T09:54:29+07:00",
+    "agent": "BURU",
+    "type": "mint_watch",
+    "data": {
+      "tg_latest": {},
+      "source_log": "check-2026-11-29-0951-rutin.log",
       "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
     }
   }
