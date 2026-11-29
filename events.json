@@ -1,29 +1,5 @@
 [
   {
-    "id": "evt-8a8d85c82ff1ea6a386e",
-    "ts": "2026-11-29T03:04:32+07:00",
-    "agent": "PASAR",
-    "type": "sell_watch",
-    "data": {
-      "collections": 28,
-      "http_ok": 28,
-      "total_floor_bnb": 10.0047036,
-      "total_volume_bnb": 28.40020194,
-      "source_file": "nft-floors-2026-11-29-0227-s6.jsonl"
-    }
-  },
-  {
-    "id": "evt-572406abb1e1cae26d05",
-    "ts": "2026-11-29T03:24:11+07:00",
-    "agent": "BURU",
-    "type": "mint_watch",
-    "data": {
-      "tg_latest": {},
-      "source_log": "check-2026-11-29-0321-rutin.log",
-      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
-    }
-  },
-  {
     "id": "evt-1e0bf268e50ebe729c18",
     "ts": "2026-11-29T03:46:33+07:00",
     "agent": "PASAR",
@@ -1184,6 +1160,30 @@
     "data": {
       "tg_latest": {},
       "source_log": "check-2026-11-30-0251-rutin.log",
+      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
+    }
+  },
+  {
+    "id": "evt-e405fb97434e9093d4c6",
+    "ts": "2026-11-30T03:10:35+07:00",
+    "agent": "PASAR",
+    "type": "sell_watch",
+    "data": {
+      "collections": 28,
+      "http_ok": 28,
+      "total_floor_bnb": 10.0047036,
+      "total_volume_bnb": 28.40020194,
+      "source_file": "nft-floors-2026-11-30-0257-s6.jsonl"
+    }
+  },
+  {
+    "id": "evt-74cea263eb1dcdeeadf1",
+    "ts": "2026-11-30T03:23:25+07:00",
+    "agent": "BURU",
+    "type": "mint_watch",
+    "data": {
+      "tg_latest": {},
+      "source_log": "check-2026-11-30-0321-rutin.log",
       "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
     }
   }
