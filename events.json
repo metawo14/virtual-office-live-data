@@ -1,42 +1,5 @@
 [
   {
-    "id": "evt-c66a07a136ab86b2b3d8",
-    "ts": "2026-11-29T07:11:47+07:00",
-    "agent": "PASAR",
-    "type": "sell_watch",
-    "data": {
-      "collections": 28,
-      "http_ok": 28,
-      "total_floor_bnb": 10.0047036,
-      "total_volume_bnb": 28.40020194,
-      "source_file": "nft-floors-2026-11-29-0657-s6.jsonl"
-    }
-  },
-  {
-    "id": "evt-11b98c86c99850fd206a",
-    "ts": "2026-11-29T07:25:08+07:00",
-    "agent": "BURU",
-    "type": "mint_watch",
-    "data": {
-      "tg_latest": {},
-      "source_log": "check-2026-11-29-0721-rutin.log",
-      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
-    }
-  },
-  {
-    "id": "evt-3549e30fc9806d329523",
-    "ts": "2026-11-29T07:41:35+07:00",
-    "agent": "PASAR",
-    "type": "sell_watch",
-    "data": {
-      "collections": 28,
-      "http_ok": 28,
-      "total_floor_bnb": 10.0047036,
-      "total_volume_bnb": 28.40020194,
-      "source_file": "nft-floors-2026-11-29-0727-s6.jsonl"
-    }
-  },
-  {
     "id": "evt-f9f595c5f33bb2e5d221",
     "ts": "2026-11-29T07:54:16+07:00",
     "agent": "BURU",
@@ -1186,6 +1149,39 @@
     "data": {
       "tg_latest": {},
       "source_log": "check-2026-11-30-0651-rutin.log",
+      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
+    }
+  },
+  {
+    "id": "evt-3a44af1c8d660bfd2f07",
+    "ts": "2026-11-30T06:56:58+07:00",
+    "agent": "BURU",
+    "type": "bagent",
+    "data": {
+      "detail": "[2026-11-30 06:56:58 WIB] BLOCKER: BNB 0.0004832768133606 < 0.001; stop semua klaim"
+    }
+  },
+  {
+    "id": "evt-c5840c372e6ffcfaedd1",
+    "ts": "2026-11-30T07:11:34+07:00",
+    "agent": "PASAR",
+    "type": "sell_watch",
+    "data": {
+      "collections": 28,
+      "http_ok": 28,
+      "total_floor_bnb": 10.0047036,
+      "total_volume_bnb": 28.40020194,
+      "source_file": "nft-floors-2026-11-30-0657-s6.jsonl"
+    }
+  },
+  {
+    "id": "evt-e0d7a4d2355c1c9ebb49",
+    "ts": "2026-11-30T07:24:59+07:00",
+    "agent": "BURU",
+    "type": "mint_watch",
+    "data": {
+      "tg_latest": {},
+      "source_log": "check-2026-11-30-0721-rutin.log",
       "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
     }
   }
