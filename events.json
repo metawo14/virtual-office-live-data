@@ -1,16 +1,5 @@
 [
   {
-    "id": "evt-c64f548baf3d20124028",
-    "ts": "2026-11-29T14:54:05+07:00",
-    "agent": "BURU",
-    "type": "mint_watch",
-    "data": {
-      "tg_latest": {},
-      "source_log": "check-2026-11-29-1451-rutin.log",
-      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
-    }
-  },
-  {
     "id": "evt-d726c12d44ac948937d9",
     "ts": "2026-11-29T15:11:17+07:00",
     "agent": "PASAR",
@@ -1170,6 +1159,17 @@
     "data": {
       "tg_latest": {},
       "source_log": "check-2026-12-03-0951-rutin.log",
+      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
+    }
+  },
+  {
+    "id": "evt-b66ee491fba7fac9c5a1",
+    "ts": "2026-12-03T10:23:06+07:00",
+    "agent": "BURU",
+    "type": "mint_watch",
+    "data": {
+      "tg_latest": {},
+      "source_log": "check-2026-12-03-1021-rutin.log",
       "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
     }
   }
