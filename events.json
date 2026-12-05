@@ -1,16 +1,5 @@
 [
   {
-    "id": "evt-30ee6416bf0ac841fbc4",
-    "ts": "2026-11-29T19:56:43+07:00",
-    "agent": "BURU",
-    "type": "iao_check",
-    "data": {
-      "mcap_usd": 5956.0,
-      "trigger_usd": 1000000,
-      "reached": false
-    }
-  },
-  {
     "id": "evt-97c8f190a0d261ad589d",
     "ts": "2026-11-29T20:15:51+07:00",
     "agent": "PASAR",
@@ -1152,6 +1141,17 @@
     "data": {
       "tg_latest": {},
       "source_log": "check-2026-12-05-1651-rutin.log",
+      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
+    }
+  },
+  {
+    "id": "evt-2f2e1effc3246c13b90e",
+    "ts": "2026-12-05T17:23:53+07:00",
+    "agent": "BURU",
+    "type": "mint_watch",
+    "data": {
+      "tg_latest": {},
+      "source_log": "check-2026-12-05-1721-rutin.log",
       "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
     }
   }
