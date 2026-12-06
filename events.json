@@ -1,25 +1,5 @@
 [
   {
-    "id": "evt-1596ab835b33b4ce2810",
-    "ts": "2026-11-29T21:24:44+07:00",
-    "agent": "BURU",
-    "type": "mint_watch",
-    "data": {
-      "tg_latest": {},
-      "source_log": "check-2026-11-29-2121-rutin.log",
-      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
-    }
-  },
-  {
-    "id": "evt-6c822179631cbb834271",
-    "ts": "2026-11-29T22:00:25+07:00",
-    "agent": "TUGAS",
-    "type": "loker",
-    "data": {
-      "findings_total": 81
-    }
-  },
-  {
     "id": "evt-b6d94e3a096afadbe699",
     "ts": "2026-11-29T22:09:58+07:00",
     "agent": "PASAR",
@@ -1146,6 +1126,28 @@
     "data": {
       "tg_latest": {},
       "source_log": "check-2026-12-06-1151-rutin.log",
+      "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
+    }
+  },
+  {
+    "id": "evt-4801e3e079b2fbd40e1d",
+    "ts": "2026-12-06T11:56:33+07:00",
+    "agent": "BURU",
+    "type": "iao_check",
+    "data": {
+      "mcap_usd": null,
+      "trigger_usd": 1000000,
+      "reached": false
+    }
+  },
+  {
+    "id": "evt-112006f204a7a75d74e8",
+    "ts": "2026-12-06T12:23:29+07:00",
+    "agent": "BURU",
+    "type": "mint_watch",
+    "data": {
+      "tg_latest": {},
+      "source_log": "check-2026-12-06-1221-rutin.log",
       "note": "cek rutin mint-watch 5 menit selesai; hasil detail di daily log"
     }
   }
